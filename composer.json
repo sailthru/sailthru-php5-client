@@ -16,6 +16,6 @@
         "verify": ["@test", "@test:package"]
     },
     "archive": {
-        "exclude": ["/vendor", "/tests", "/scripts", "/.github", "/composer.lock", "/phpunit.xml*", "/.phpunit.cache"]
+        "exclude": ["/vendor", "/tests", "/scripts", "/.github", "/composer.lock", "/phpunit.xml*", "/.phpunit.cache", "/dist"]
     }
 }
